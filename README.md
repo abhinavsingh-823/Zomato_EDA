@@ -97,6 +97,7 @@ Dining: 77 offline vs 33 online. Every other type leans online.
 - Converted `rate` from text like `"4.1/5"` into a numeric column
 - Lowercased column names and renamed `approx_cost(for two people)` to `approx_cost`
 - Checked for missing values (none) and duplicate rows (none)
+- Noticed that 3 restaurants (Onesta, San Churro Cafe, CAFE NOVA) are each listed under two categories. These are valid listings, so all 148 rows were kept
 
 ## 📦 Dataset
 
