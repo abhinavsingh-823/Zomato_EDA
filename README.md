@@ -21,14 +21,6 @@ Ten business questions, answered with Python.
 
 ---
 
-## 👋 Hi, I'm Abhinav
-
-I'm a Biotechnology Engineering student at UIET, Panjab University, and I'm teaching myself data analytics, with an eye on becoming a data analyst. I also run **[Classmate AI](https://classmateai.in)**, an AI-powered Maths and Science tutoring platform for Class 8 to 10 students.
-
-This project is my first full pass at the analyst workflow on a real dataset: **clean the data, ask sharp questions, and let the numbers talk.** Food is a good subject for that, because everyone has an opinion about restaurants and the data sometimes disagrees with them.
-
----
-
 ## 🎯 What this project is about
 
 A Zomato dataset of **148 restaurants** lists each restaurant's type, rating, votes, approximate cost for two, and whether it offers online ordering or table booking. I used it to answer ten questions a restaurant owner or a food-delivery business might ask.
