@@ -168,11 +168,6 @@ Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
 - [ ] Build a Power BI / Excel dashboard version of these findings
 - [ ] Repeat the analysis in SQL
 
-## 📬 Let's connect
-
-- 🌐 **Classmate AI:** [classmateai.in](https://classmateai.in)
-- 💼 **LinkedIn:** [add your link here]
-- 🐙 **GitHub:** [@your-username](https://github.com/your-username)
 
 If this project helped you, a ⭐ on the repo means a lot.
 
